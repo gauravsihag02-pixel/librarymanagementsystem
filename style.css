@@ -1,0 +1,240 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f8f9fa;
+    color: #1e293b;
+    line-height: 1.5;
+    padding: 24px 16px;
+}
+
+.container {
+    max-width: 1050px;
+    margin: 0 auto;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(15, 23, 42, 0.08);
+    overflow: hidden;
+    padding-bottom: 24px;
+}
+
+/* Header & Navigation */
+h1 {
+    background: linear-gradient(135deg, #1e3a8a, #2563eb);
+    color: #ffffff;
+    padding: 20px 28px;
+    font-size: 24px;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    background: #f8fafc;
+    padding: 12px 28px;
+    border-bottom: 1px solid #e2e8f0;
+    margin-bottom: 24px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #334155;
+    font-weight: 600;
+    font-size: 14px;
+    padding: 8px 14px;
+    border-radius: 6px;
+    transition: all 0.2s ease;
+}
+
+nav a:hover {
+    background: #e2e8f0;
+    color: #0f172a;
+}
+
+nav a.active {
+    background: #2563eb;
+    color: #ffffff;
+}
+
+/* Headings & Content Spacing */
+h2, h3, form, table, .msg, .stats-grid {
+    margin-left: 28px;
+    margin-right: 28px;
+}
+
+h2 {
+    font-size: 19px;
+    color: #0f172a;
+    margin-bottom: 12px;
+    margin-top: 8px;
+}
+
+h3 {
+    font-size: 16px;
+    color: #334155;
+    margin-top: 22px;
+    margin-bottom: 10px;
+}
+
+/* Dashboard Summary Cards */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.stat-card {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-left: 4px solid #2563eb;
+    border-radius: 8px;
+    padding: 16px 20px;
+}
+
+.stat-card.green { border-left-color: #16a34a; }
+.stat-card.orange { border-left-color: #ea580c; }
+.stat-card.purple { border-left-color: #7c3aed; }
+
+.stat-card .label {
+    font-size: 13px;
+    color: #64748b;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+}
+
+.stat-card .value {
+    font-size: 28px;
+    font-weight: 700;
+    color: #0f172a;
+    margin-top: 4px;
+}
+
+/* Forms & Inputs */
+form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+    background: #f8fafc;
+    padding: 14px;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    margin-bottom: 16px;
+}
+
+input[type="text"],
+input[type="number"] {
+    padding: 9px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 14px;
+    outline: none;
+    min-width: 170px;
+    background: #fff;
+}
+
+input[type="text"]:focus,
+input[type="number"]:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+button {
+    padding: 9px 16px;
+    background: #2563eb;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+form a {
+    font-size: 14px;
+    color: #64748b;
+    text-decoration: none;
+    padding: 6px 8px;
+}
+
+form a:hover {
+    color: #0f172a;
+}
+
+/* Tables */
+table {
+    width: calc(100% - 56px);
+    border-collapse: collapse;
+    margin-top: 8px;
+    font-size: 14px;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid #e2e8f0;
+}
+
+th, td {
+    padding: 12px 14px;
+    text-align: left;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+th {
+    background: #f1f5f9;
+    color: #334155;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 12px;
+    letter-spacing: 0.4px;
+}
+
+tr:hover td {
+    background: #f8fafc;
+}
+
+td a {
+    color: #dc2626;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+td a:hover {
+    text-decoration: underline;
+}
+
+/* Alert / Message Banner */
+.msg {
+    padding: 12px 16px;
+    margin-bottom: 16px;
+    background: #eff6ff;
+    color: #1e40af;
+    border: 1px solid #bfdbfe;
+    border-left: 4px solid #2563eb;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+/* Status Badges */
+.badge {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.badge-ok { background: #dcfce7; color: #166534; }
+.badge-late { background: #fee2e2; color: #991b1b; }
